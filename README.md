@@ -55,4 +55,4 @@ These commands create local development builds. Distribution signing, notarizati
 - **Selected-app capture** has been tested with simulated input. Its native helpers still need compile and playback checks on real Windows and macOS systems.
 - **Fullscreen and tab capture** depend on the host browser's support and permissions.
 
-The [original browser prototype](https://github.com/Itachi0099/Airy-/tree/v0.1.0) is available as a tagged snapshot.
+The [original browser prototype](https://github.com/Zagotmefreakin/Airy-/tree/v0.1.0) is available as a tagged snapshot.
